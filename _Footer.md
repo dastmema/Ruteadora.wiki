@@ -1,5 +1,5 @@
-# Consideraciones generales
-Antes de utilizar la ruteadora tenga en cuenta lo siguiente:
+## Consideraciones generales
+#### Antes de utilizar la ruteadora tenga en cuenta lo siguiente:
 
 + **Es obligatorio** utilizar gafas cuando vaya a poner en funcionamiento la ruteadora
 + Si va a realizar alguna perforación, asegurese de colocar material de protección debajo del que va a perforar.
