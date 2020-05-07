@@ -5,7 +5,7 @@ El manejo de la ruteadora es un proceso que requiere de un poco de habilidad y m
 Una lista con descripción sobre los programas usados en la elaborción de PCBs y uso de la ruteadora.
 
 ## [Tutorial](#)
-> Antes de realizar el tutorial, asegurate de haber pasado por la sección de [programas](wiki-programas).
+> Antes de realizar el tutorial, asegurate de haber pasado por la sección de [programas][].
 
 + [Parte 1 - Creando una PCB prototipo](wiki-parte1)
 + [Parte 2 - Exportando un GERBER](wiki-parte2)
