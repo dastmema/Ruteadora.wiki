@@ -1,4 +1,4 @@
-* [Documentación](/)
+* [Documentación](home)
     * [Programas][]
     * [Tutorial][]
         * [Parte 1: PCB][parte1]
