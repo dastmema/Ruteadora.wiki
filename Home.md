@@ -1,7 +1,7 @@
 # Información
 El manejo de la ruteadora es un proceso que requiere de un poco de habilidad y mucha paciencia para tener el resultado esperado.
 
-## [Programas](https://github.com/dastmema/Ruteadora/wiki/Programas)
+## [Programas](programas)
 Una lista con descripción sobre los programas usados en la elaborción de PCBs y uso de la ruteadora.
 
 ## [Tutorial](#)
