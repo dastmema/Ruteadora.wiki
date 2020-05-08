@@ -1,4 +1,5 @@
 # Creando una PCB prototipo
+
 Al momento de elaborar el esquema del circuito se puede utilizar cualquier software de automatización de diseño electrónico ([EDA][]); no importa la robustez o complejidad del mismo, si el programa posee la capacidad de generar archivos [GERBER][], funciona para esta guía.
 
 > En la sección de _[Programas][]_ se encuentra la información sobre el software usado en esta guía.
@@ -23,11 +24,7 @@ Usando la herramienta de pistas, sigue las guias para hacer  las conexiones de l
 
 ![pcb-lista][img-pcb3]
 
-Una vez lista la PCB en el software de edición, se procede a guardar y exportar los archivos de fabricación [GERBER][]:
-
-![exportacion_gerber][img-export]
-
-Y con esos archivos se puede proceder a la [parte 2][parte2] de este tutorial.
+> Si ya tienes lista la PCB en el software de edición, continua a la [parte 2][parte2] de este tutorial.
 
 ---
 <!-- Sección de enlaces de referencia -->
@@ -51,9 +48,6 @@ Y con esos archivos se puede proceder a la [parte 2][parte2] de este tutorial.
 
 [img-pcb3]: https://github.com/cap-repositories/Ruteadora/raw/master/miscelanea/imagenes/PCB3_USBA_USBB.PNG
     "PCB Lista"
-
-[img-export]: https://github.com/cap-repositories/Ruteadora/raw/master/miscelanea/imagenes/gengerber_USBA_USBB.png
-    "Exportar GERBER"
 
 [parte2]: Tutorial---Parte-2 
     "Exportando un GERBER"
