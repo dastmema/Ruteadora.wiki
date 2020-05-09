@@ -57,3 +57,5 @@ Estas son utilizadas por el software para mover la herramienta y crear el mapa d
 ![alt](https://github.com/cap-repositories/Ruteadora/raw/master/miscelanea/imagenes/heightmap_end_opencncpilot_USBA_USBB.PNG)
 
 Vaya al recuadro "Probing" y presione Save, se abrira una ventana con la cual podrá crear un archivo con la información del mapa de alturas de forma que si se pierde esta información la pueda cargar utilizando el boton Load en el recuadro "Probing". Por ultimo retire los caimanes de prueba, conecte el spindle (que desconectó previamente) y la ruteadora estará lista para realizar el grabado de las pistas.
+
+Con eso listo, se puede proceder a la [parte 5](Tutorial---Parte-5) del tutorial.
