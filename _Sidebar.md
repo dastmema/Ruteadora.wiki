@@ -1,3 +1,4 @@
+<!-- TODO: añadir las paginas restantes -->
 * [Documentación](home)
     * [Programas][]
     * [Tutorial][]
@@ -6,8 +7,8 @@
         * [Parte 3: GCode][parte3]
         * [Parte 4: Entorno][parte4]
         * [Parte 5: Fabricación][parte5]
-        * [Anexos][anexo]
-    * [Ruteadora](#)
+        <!-- * [Anexos][anexo]-->
+    <!--* [Ruteadora](#)-->
 
 <!-- Sección de enlaces de referencia -->
 [programas]: programas
